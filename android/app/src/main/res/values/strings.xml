@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Reaction Test</string>
+    <string name="title_activity_main">Reaction Test</string>
+    <string name="package_name">com.godyu.reactiontest</string>
+    <string name="custom_url_scheme">com.godyu.reactiontest</string>
+</resources>
